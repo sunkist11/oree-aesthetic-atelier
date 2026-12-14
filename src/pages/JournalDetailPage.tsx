@@ -12,7 +12,7 @@ export function JournalDetailPage() {
     return (
       <div className="pt-32 pb-28 max-w-[900px] mx-auto px-5 sm:px-8 text-center space-y-6">
         <p className="text-xs tracking-[0.24em] text-[#5E6B55]">JOURNAL NOT FOUND</p>
-        <h1 className="font-display text-4xl font-light text-[#3B2F2A]">
+        <h1 className="font-serif-ko text-[clamp(1.75rem,4vw,2.5rem)] font-light text-[#3B2F2A]">
           요청하신 글을 찾을 수 없습니다
         </h1>
         <Link
@@ -48,7 +48,7 @@ export function JournalDetailPage() {
             <span aria-hidden="true">·</span>
             <span>{article.readingTime}</span>
           </div>
-          <h1 className="text-[clamp(1.85rem,4vw,2.85rem)] font-light text-[#3B2F2A] leading-[1.3]">
+          <h1 className="font-serif-ko text-[clamp(1.75rem,4vw,2.75rem)] font-light text-[#3B2F2A] leading-[1.3]">
             {article.title}
           </h1>
           <p className="font-display text-xl sm:text-2xl italic text-[#6E5F58]">
@@ -67,7 +67,7 @@ export function JournalDetailPage() {
         </div>
 
         {/* Full-Length Editorial Body */}
-        <div className="space-y-7 text-[15px] sm:text-base text-[#3B2F2A]/90 leading-[1.95]">
+        <div className="font-serif-ko font-light space-y-7 text-[15.5px] sm:text-[17px] text-[#3B2F2A]/92 leading-[2.05]">
           {article.paragraphs.map((paragraph, idx) => (
             <p key={idx}>{paragraph}</p>
           ))}
@@ -76,7 +76,7 @@ export function JournalDetailPage() {
         {/* Key Daily Routine Summary */}
         <Reveal className="mt-12 p-7 sm:p-8 border border-[#D9CFC3] bg-[#EFE9DF] space-y-4">
           <p className="text-xs tracking-[0.2em] text-[#5E6B55]">DAILY ROUTINE SUMMARY</p>
-          <h2 className="text-lg font-medium text-[#3B2F2A]">일상 속 핵심 정리</h2>
+          <h2 className="font-serif-ko text-lg font-normal text-[#3B2F2A]">일상 속 핵심 정리</h2>
           <ul className="space-y-2.5 text-sm text-[#5C4E47] leading-relaxed">
             {article.keyTakeaways.map((point) => (
               <li key={point} className="flex gap-3">
@@ -111,7 +111,7 @@ export function JournalDetailPage() {
                   <span className="text-xs tracking-[0.14em] text-[#6E5F58] tabular-nums">
                     {other.category} · {other.publishedAt}
                   </span>
-                  <h3 className="text-lg font-normal text-[#3B2F2A]">{other.title}</h3>
+                  <h3 className="font-serif-ko text-lg font-normal text-[#3B2F2A]">{other.title}</h3>
                 </div>
                 <span className="inline-flex items-center gap-1.5 text-xs tracking-[0.12em] text-[#5E6B55]">
                   <span>이어 읽기</span>

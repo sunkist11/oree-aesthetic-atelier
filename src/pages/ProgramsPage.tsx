@@ -29,10 +29,10 @@ export function ProgramsPage() {
         <Reveal className="pb-10 md:pb-14 border-b border-[#D9CFC3] flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <div className="space-y-3 max-w-2xl">
             <p className="text-xs tracking-[0.24em] text-[#5E6B55]">SIGNATURE PROGRAM</p>
-            <h1 className="font-display text-[clamp(2.2rem,5vw,3.9rem)] font-light leading-[1.12] text-[#3B2F2A]">
+            <h1 className="font-serif-ko text-[clamp(2rem,5vw,3.9rem)] font-light leading-[1.12] tracking-[0.02em] text-[#3B2F2A]">
               Six Hand-Led Rituals
             </h1>
-            <p className="text-sm sm:text-base text-[#5C4E47] leading-relaxed">
+            <p className="font-serif-ko text-sm sm:text-base font-light text-[#5C4E47] leading-relaxed">
               전 제품 성분표를 공개하고, 오직 손으로 하는 매뉴얼 케어와 충분한 사전 상담을 중심으로 구성한 여섯 가지 프로그램입니다.
             </p>
           </div>
@@ -89,7 +89,7 @@ export function ProgramsPage() {
                       <span aria-hidden="true">·</span>
                       <span>{program.duration}</span>
                     </div>
-                    <h2 className="font-display text-2xl sm:text-[1.7rem] font-normal text-[#3B2F2A]">
+                    <h2 className="font-serif-ko text-2xl sm:text-[1.7rem] font-normal tracking-[0.02em] text-[#3B2F2A]">
                       <Link
                         to={`/programs/${program.slug}`}
                         className="group-hover:text-[#5E6B55] transition-colors"
@@ -97,7 +97,7 @@ export function ProgramsPage() {
                         {program.titleEn}
                       </Link>
                     </h2>
-                    <p className="mt-1 text-sm font-medium text-[#5E6B55]">{program.titleKo}</p>
+                    <p className="mt-1 font-serif-ko text-[15px] font-normal text-[#5E6B55]">{program.titleKo}</p>
                     <p className="mt-3 text-sm text-[#5C4E47] leading-relaxed">
                       {program.shortDesc}
                     </p>

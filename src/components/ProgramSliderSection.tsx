@@ -69,7 +69,7 @@ export function ProgramSliderSection() {
             <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{copy.programsEyebrow}</p>
             <h2
               id="signature-program-heading"
-              className="text-2xl sm:text-3xl md:text-[2.15rem] font-light text-[#3B2F2A]"
+              className="font-serif-ko text-[clamp(1.45rem,3.4vw,2.15rem)] font-light text-[#3B2F2A] leading-snug"
             >
               {copy.programsTitle}
             </h2>
@@ -145,10 +145,10 @@ export function ProgramSliderSection() {
                     <span>{lang === 'KR' ? program.duration : program.durationEn}</span>
                   </div>
 
-                  <h3 className="font-display text-2xl sm:text-[1.65rem] font-normal tracking-[0.04em] text-[#3B2F2A] leading-snug">
+                  <h3 className="font-serif-ko text-2xl sm:text-[1.65rem] font-normal tracking-[0.04em] text-[#3B2F2A] leading-snug">
                     {program.titleEn}
                   </h3>
-                  <p className="mt-1 text-sm font-medium text-[#5E6B55]">{program.titleKo}</p>
+                  <p className="mt-1 font-serif-ko text-[15px] font-normal text-[#5E6B55]">{program.titleKo}</p>
 
                   <p className="mt-3.5 text-sm text-[#5C4E47] leading-relaxed">
                     {lang === 'KR' ? program.shortDesc : program.shortDescEn}

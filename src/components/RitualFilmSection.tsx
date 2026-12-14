@@ -52,7 +52,7 @@ export function RitualFilmSection() {
             <p className="text-xs tracking-[0.24em] text-[#5E6B55] mb-3">{copy.filmEyebrow}</p>
             <h2
               id="ritual-film-heading"
-              className="text-2xl sm:text-3xl md:text-[2.1rem] font-light text-[#3B2F2A]"
+              className="font-serif-ko text-[clamp(1.45rem,3.4vw,2.1rem)] font-light text-[#3B2F2A] leading-snug"
             >
               {copy.filmTitle}
             </h2>
@@ -141,7 +141,7 @@ export function RitualFilmSection() {
                     <div className="my-auto max-w-2xl mx-auto text-center px-3">
                       <p
                         aria-live="polite"
-                        className="inline-block bg-[#2A201C]/75 px-4 py-2.5 text-sm sm:text-base md:text-lg font-light leading-relaxed text-[#F6F2EC]"
+                        className="inline-block bg-[#2A201C]/75 px-4 py-2.5 font-serif-ko text-sm sm:text-base md:text-lg font-light leading-relaxed text-[#F6F2EC]"
                       >
                         {copy.filmVttPreviewCues[cueIndex]}
                       </p>

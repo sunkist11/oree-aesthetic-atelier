@@ -10,10 +10,10 @@ export function PricePage() {
         {/* Header */}
         <Reveal className="pb-12 border-b border-[#D9CFC3] space-y-4">
           <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{PRICE_PAGE_COPY.eyebrow}</p>
-          <h1 className="font-display text-[clamp(2.2rem,5vw,3.9rem)] font-light leading-[1.12] text-[#3B2F2A]">
+          <h1 className="font-serif-ko text-[clamp(1.9rem,4.8vw,3.6rem)] font-light leading-[1.18] text-[#3B2F2A]">
             {PRICE_PAGE_COPY.title}
           </h1>
-          <p className="text-sm sm:text-base text-[#5C4E47] leading-relaxed max-w-2xl">
+          <p className="font-serif-ko text-sm sm:text-base font-light text-[#5C4E47] leading-relaxed max-w-2xl">
             {PRICE_PAGE_COPY.subtitle}
           </p>
           <p className="pt-2 text-sm font-medium text-[#3B2F2A]">
@@ -24,7 +24,7 @@ export function PricePage() {
         {/* Full Price Table */}
         <section aria-labelledby="single-price-heading" className="py-14 md:py-18 border-b border-[#D9CFC3]">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
-            <h2 id="single-price-heading" className="text-xl sm:text-2xl font-light text-[#3B2F2A]">
+            <h2 id="single-price-heading" className="font-serif-ko text-xl sm:text-2xl font-light text-[#3B2F2A]">
               1회 이용 최종지급요금 (Sample)
             </h2>
             <p className="text-xs text-[#6E5F58]">{PRICE_PAGE_COPY.vatNotice}</p>
@@ -42,11 +42,11 @@ export function PricePage() {
                 <div className="md:col-span-4 space-y-0.5">
                   <Link
                     to={`/programs/${row.slug}`}
-                    className="font-display text-xl sm:text-2xl text-[#3B2F2A] hover:text-[#5E6B55] transition-colors block"
+                    className="font-serif-ko text-xl sm:text-2xl font-normal tracking-[0.02em] text-[#3B2F2A] hover:text-[#5E6B55] transition-colors block"
                   >
                     {row.titleEn}
                   </Link>
-                  <p className="text-sm text-[#5C4E47]">{row.titleKo}</p>
+                  <p className="font-serif-ko text-sm font-normal text-[#5C4E47]">{row.titleKo}</p>
                 </div>
                 <div className="md:col-span-3 text-xs sm:text-sm text-[#6E5F58] tabular-nums">
                   {row.duration}
@@ -68,10 +68,10 @@ export function PricePage() {
             <p className="text-xs tracking-[0.24em] text-[#5E6B55]">
               {PRICE_PAGE_COPY.membershipEyebrow}
             </p>
-            <h2 id="membership-heading" className="text-2xl sm:text-3xl font-light text-[#3B2F2A]">
+            <h2 id="membership-heading" className="font-serif-ko text-[clamp(1.45rem,3.2vw,2rem)] font-light text-[#3B2F2A]">
               {PRICE_PAGE_COPY.membershipTitle}
             </h2>
-            <p className="text-sm text-[#5C4E47] leading-relaxed">
+            <p className="font-serif-ko text-sm sm:text-base font-light text-[#5C4E47] leading-relaxed">
               {PRICE_PAGE_COPY.membershipSubtitle}
             </p>
           </Reveal>
@@ -87,11 +87,11 @@ export function PricePage() {
                     <span>{tier.sessions}</span>
                     <span>유효기간: {tier.validity}</span>
                   </div>
-                  <h3 className="text-xl font-medium text-[#3B2F2A]">{tier.name}</h3>
+                  <h3 className="font-serif-ko text-xl font-normal text-[#3B2F2A]">{tier.name}</h3>
                   <p className="text-sm text-[#5C4E47] leading-relaxed">{tier.description}</p>
                 </div>
                 <div className="pt-5 border-t border-[#D9CFC3] space-y-1">
-                  <p className="font-display text-3xl text-[#3B2F2A] tabular-nums">
+                  <p className="font-sans text-2xl sm:text-[1.7rem] font-normal text-[#3B2F2A] tabular-nums">
                     {tier.totalPrice}
                   </p>
                   <p className="text-xs text-[#6E5F58] tabular-nums">{tier.perSessionNote}</p>
@@ -103,7 +103,7 @@ export function PricePage() {
           {/* Transparent Refund & Settlement Standard */}
           <Reveal className="p-7 sm:p-10 border border-[#D9CFC3] bg-[#F6F2EC] space-y-5">
             <p className="text-xs tracking-[0.2em] text-[#5E6B55]">SETTLEMENT STANDARD · SAMPLE</p>
-            <h3 className="text-lg sm:text-xl font-medium text-[#3B2F2A]">
+            <h3 className="font-serif-ko text-lg sm:text-xl font-normal text-[#3B2F2A]">
               {PRICE_PAGE_COPY.refundTitle}
             </h3>
             <ul className="space-y-3 text-sm text-[#5C4E47] leading-relaxed">

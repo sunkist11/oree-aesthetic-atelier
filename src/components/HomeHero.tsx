@@ -161,7 +161,7 @@ export function HomeHero() {
               delay: prefersReduced ? 0 : 0.82,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="mt-6 text-sm sm:text-base md:text-lg font-light text-[#F6F2EC]/92 tracking-[0.02em] leading-relaxed"
+            className="mt-6 font-serif-ko text-base sm:text-lg md:text-[1.2rem] font-light text-[#F6F2EC]/92 leading-relaxed"
           >
             {copy.heroSub}
           </motion.p>

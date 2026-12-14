@@ -10,10 +10,10 @@ export function JournalPage() {
       <div className="max-w-[1360px] mx-auto px-5 sm:px-8 pb-20 md:pb-24">
         <Reveal className="pb-12 border-b border-[#D9CFC3] max-w-2xl space-y-4">
           <p className="text-xs tracking-[0.24em] text-[#5E6B55]">JOURNAL</p>
-          <h1 className="font-display text-[clamp(2.2rem,5vw,3.9rem)] font-light leading-[1.12] text-[#3B2F2A]">
+          <h1 className="font-serif-ko text-[clamp(2rem,5vw,3.9rem)] font-light leading-[1.12] tracking-[0.02em] text-[#3B2F2A]">
             Quiet Notes on Daily Rituals
           </h1>
-          <p className="text-sm sm:text-base text-[#5C4E47] leading-relaxed">
+          <p className="font-serif-ko text-sm sm:text-base font-light text-[#5C4E47] leading-relaxed">
             계절의 흐름과 일상 세안, 보습 습관을 차분하게 정리한 오레의 정보성 아카이브입니다.
           </p>
         </Reveal>
@@ -41,7 +41,7 @@ export function JournalPage() {
                       <span aria-hidden="true">·</span>
                       <span>{article.publishedAt}</span>
                     </div>
-                    <h2 className="text-xl font-normal text-[#3B2F2A] group-hover:text-[#5E6B55] transition-colors">
+                    <h2 className="font-serif-ko text-xl font-normal text-[#3B2F2A] group-hover:text-[#5E6B55] transition-colors">
                       <Link to={`/journal/${article.slug}`}>{article.title}</Link>
                     </h2>
                     <p className="mt-1 font-display text-base italic text-[#6E5F58]">

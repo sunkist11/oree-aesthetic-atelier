@@ -48,11 +48,11 @@ export function HomePage() {
             <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{copy.wayEyebrow}</p>
             <h2
               id="oree-way-heading"
-              className="text-2xl sm:text-3xl md:text-[2.15rem] font-light text-[#3B2F2A]"
+              className="font-serif-ko text-[clamp(1.45rem,3.4vw,2.15rem)] font-light text-[#3B2F2A] leading-snug"
             >
               {copy.wayTitle}
             </h2>
-            <p className="text-sm text-[#6E5F58]">{copy.waySubtitle}</p>
+            <p className="font-serif-ko text-sm sm:text-base font-light text-[#6E5F58] leading-relaxed">{copy.waySubtitle}</p>
           </Reveal>
 
           <div className="grid grid-cols-1 md:grid-cols-3 border-t border-[#D9CFC3]">
@@ -68,10 +68,10 @@ export function HomePage() {
                   <span className="font-display text-sm tracking-[0.22em] text-[#5E6B55] tabular-nums">
                     {item.number}
                   </span>
-                  <h3 className="mt-4 font-display text-3xl sm:text-4xl font-light tracking-[0.06em] text-[#3B2F2A]">
+                  <h3 className="mt-4 font-serif-ko text-3xl sm:text-4xl font-light tracking-[0.06em] text-[#3B2F2A]">
                     {item.titleEn}
                   </h3>
-                  <p className="mt-2 text-sm font-medium text-[#5E6B55]">{item.titleKo}</p>
+                  <p className="mt-2 font-serif-ko text-[15px] font-normal text-[#5E6B55]">{item.titleKo}</p>
                 </div>
                 <p className="text-sm sm:text-[15px] text-[#5C4E47] leading-[1.8]">{item.desc}</p>
               </Reveal>
@@ -94,11 +94,11 @@ export function HomePage() {
               <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{copy.priceEyebrow}</p>
               <h2
                 id="price-preview-heading"
-                className="text-2xl sm:text-3xl md:text-[2.15rem] font-light text-[#3B2F2A]"
+                className="font-serif-ko text-[clamp(1.45rem,3.4vw,2.15rem)] font-light text-[#3B2F2A] leading-snug"
               >
                 {copy.priceTitle}
               </h2>
-              <p className="text-sm text-[#6E5F58] leading-relaxed">{copy.priceSubtitle}</p>
+              <p className="font-serif-ko text-sm sm:text-base font-light text-[#6E5F58] leading-relaxed">{copy.priceSubtitle}</p>
             </div>
             <p className="text-xs text-[#6E5F58] shrink-0">{copy.priceVatNote}</p>
           </Reveal>
@@ -119,10 +119,10 @@ export function HomePage() {
                     <span>{lang === 'KR' ? program.duration : program.durationEn}</span>
                   </div>
                   <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                    <h3 className="font-display text-2xl sm:text-[1.7rem] font-normal text-[#3B2F2A] group-hover:text-[#5E6B55] transition-colors">
+                    <h3 className="font-serif-ko text-2xl sm:text-[1.7rem] font-normal tracking-[0.02em] text-[#3B2F2A] group-hover:text-[#5E6B55] transition-colors">
                       {program.titleEn}
                     </h3>
-                    <span className="text-sm text-[#5C4E47]">{program.titleKo}</span>
+                    <span className="font-serif-ko text-[15px] font-normal text-[#5C4E47]">{program.titleKo}</span>
                   </div>
                 </div>
 
@@ -165,7 +165,7 @@ export function HomePage() {
               <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{copy.journalEyebrow}</p>
               <h2
                 id="journal-heading"
-                className="text-2xl sm:text-3xl md:text-[2.15rem] font-light text-[#3B2F2A]"
+                className="font-serif-ko text-[clamp(1.45rem,3.4vw,2.15rem)] font-light text-[#3B2F2A] leading-snug"
               >
                 {copy.journalTitle}
               </h2>
@@ -200,7 +200,7 @@ export function HomePage() {
                         <span aria-hidden="true">·</span>
                         <span>{article.publishedAt}</span>
                       </div>
-                      <h3 className="text-lg sm:text-xl font-normal text-[#3B2F2A] group-hover:text-[#5E6B55] transition-colors">
+                      <h3 className="font-serif-ko text-lg sm:text-xl font-normal text-[#3B2F2A] group-hover:text-[#5E6B55] transition-colors">
                         <Link to={`/journal/${article.slug}`}>
                           {lang === 'KR' ? article.title : article.titleEn}
                         </Link>
@@ -261,11 +261,11 @@ export function HomePage() {
                 <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{copy.visitEyebrow}</p>
                 <h2
                   id="visit-home-heading"
-                  className="text-2xl sm:text-3xl md:text-[2.15rem] font-light text-[#3B2F2A]"
+                  className="font-serif-ko text-[clamp(1.45rem,3.4vw,2.15rem)] font-light text-[#3B2F2A] leading-snug"
                 >
                   {copy.visitTitle}
                 </h2>
-                <p className="text-sm text-[#5C4E47] leading-relaxed">{copy.visitSubtitle}</p>
+                <p className="font-serif-ko text-sm sm:text-base font-light text-[#5C4E47] leading-relaxed">{copy.visitSubtitle}</p>
               </div>
 
               <dl className="border-t border-[#D9CFC3] divide-y divide-[#D9CFC3] text-sm">

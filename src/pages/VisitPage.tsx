@@ -72,10 +72,10 @@ export function VisitPage() {
         {/* Header */}
         <Reveal className="pb-12 border-b border-[#D9CFC3] max-w-2xl space-y-4">
           <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{VISIT_COPY.eyebrow}</p>
-          <h1 className="font-display text-[clamp(2.2rem,5vw,3.9rem)] font-light leading-[1.12] text-[#3B2F2A]">
+          <h1 className="font-serif-ko text-[clamp(1.9rem,4.8vw,3.6rem)] font-light leading-[1.18] text-[#3B2F2A]">
             {VISIT_COPY.title}
           </h1>
-          <p className="text-sm sm:text-base text-[#5C4E47] leading-relaxed">
+          <p className="font-serif-ko text-sm sm:text-base font-light text-[#5C4E47] leading-relaxed">
             {VISIT_COPY.subtitle}
           </p>
         </Reveal>
@@ -86,7 +86,7 @@ export function VisitPage() {
           className="py-14 md:py-20 border-b border-[#D9CFC3] grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start"
         >
           <div className="lg:col-span-5 space-y-6">
-            <h2 id="location-info-heading" className="text-xl sm:text-2xl font-light text-[#3B2F2A]">
+            <h2 id="location-info-heading" className="font-serif-ko text-xl sm:text-2xl font-light text-[#3B2F2A]">
               아틀리에 이용 안내 (Sample)
             </h2>
 
@@ -135,7 +135,7 @@ export function VisitPage() {
         >
           <div className="lg:col-span-4 space-y-3">
             <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{VISIT_COPY.faqEyebrow}</p>
-            <h2 id="faq-heading" className="text-2xl sm:text-3xl font-light text-[#3B2F2A]">
+            <h2 id="faq-heading" className="font-serif-ko text-[clamp(1.45rem,3.2vw,2rem)] font-light text-[#3B2F2A]">
               {VISIT_COPY.faqTitle}
             </h2>
             <p className="text-sm text-[#6E5F58] leading-relaxed">
@@ -192,7 +192,7 @@ export function VisitPage() {
               <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{VISIT_COPY.formEyebrow}</p>
               <h2
                 id="reserve-form-heading"
-                className="text-2xl sm:text-3xl font-light text-[#3B2F2A]"
+                className="font-serif-ko text-[clamp(1.45rem,3.2vw,2rem)] font-light text-[#3B2F2A]"
               >
                 {VISIT_COPY.formTitle}
               </h2>

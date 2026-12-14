@@ -69,7 +69,7 @@ export function NumbersSection() {
             </p>
             <h2
               id="numbers-heading"
-              className="text-xl sm:text-2xl md:text-3xl font-light text-[#3B2F2A]"
+              className="font-serif-ko text-[clamp(1.35rem,3vw,1.9rem)] font-light text-[#3B2F2A] leading-snug"
             >
               {copy.numbersTitle}
             </h2>

@@ -12,10 +12,10 @@ export function AboutPage() {
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8">
           <Reveal className="max-w-3xl space-y-5">
             <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{ABOUT_COPY.eyebrow}</p>
-            <h1 className="font-display text-[clamp(2.2rem,5vw,3.9rem)] font-light leading-[1.15] text-[#3B2F2A]">
+            <h1 className="font-serif-ko text-[clamp(1.85rem,4.8vw,3.6rem)] font-light leading-[1.2] text-[#3B2F2A]">
               orée — {ABOUT_COPY.title}
             </h1>
-            <p className="text-base sm:text-lg text-[#5C4E47] leading-[1.85] pt-2">
+            <p className="font-serif-ko text-base sm:text-lg font-light text-[#5C4E47] leading-[1.9] pt-2">
               {ABOUT_COPY.intro}
             </p>
           </Reveal>
@@ -33,7 +33,7 @@ export function AboutPage() {
         <div className="max-w-[1360px] mx-auto px-5 sm:px-8">
           <Reveal className="mb-12 space-y-3">
             <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{ABOUT_COPY.spacesEyebrow}</p>
-            <h2 id="space-heading" className="text-2xl sm:text-3xl font-light text-[#3B2F2A]">
+            <h2 id="space-heading" className="font-serif-ko text-[clamp(1.45rem,3.2vw,2rem)] font-light text-[#3B2F2A]">
               {ABOUT_COPY.spacesTitle}
             </h2>
           </Reveal>
@@ -47,7 +47,7 @@ export function AboutPage() {
                   </div>
                   <div className="space-y-1.5">
                     <p className="text-xs tracking-[0.14em] text-[#6E5F58]">{space.subtitle}</p>
-                    <h3 className="text-lg font-medium text-[#3B2F2A]">{space.title}</h3>
+                    <h3 className="font-serif-ko text-lg font-normal text-[#3B2F2A]">{space.title}</h3>
                     <p className="text-sm text-[#5C4E47] leading-relaxed">{space.desc}</p>
                   </div>
                 </article>
@@ -62,7 +62,7 @@ export function AboutPage() {
         <div className="max-w-[1160px] mx-auto px-5 sm:px-8">
           <Reveal className="mb-12 space-y-2.5">
             <p className="text-xs tracking-[0.24em] text-[#5E6B55]">{ABOUT_COPY.therapistsEyebrow}</p>
-            <h2 id="therapists-heading" className="text-2xl sm:text-3xl font-light text-[#3B2F2A]">
+            <h2 id="therapists-heading" className="font-serif-ko text-[clamp(1.45rem,3.2vw,2rem)] font-light text-[#3B2F2A]">
               {ABOUT_COPY.therapistsTitle}
             </h2>
             <p className="text-xs text-[#6E5F58]">{ABOUT_COPY.therapistsSubtitle}</p>
@@ -77,7 +77,7 @@ export function AboutPage() {
                   </div>
                   <div className="p-6 sm:p-8 space-y-3">
                     <p className="text-xs tracking-[0.12em] text-[#5E6B55]">{person.credential}</p>
-                    <h3 className="text-xl font-medium text-[#3B2F2A]">{person.name}</h3>
+                    <h3 className="font-serif-ko text-xl font-normal text-[#3B2F2A]">{person.name}</h3>
                     <p className="text-xs text-[#6E5F58]">{person.role}</p>
                     <p className="pt-2 text-sm text-[#5C4E47] leading-[1.85]">{person.bio}</p>
                   </div>
@@ -90,7 +90,7 @@ export function AboutPage() {
           <Reveal className="mt-14 md:mt-16 p-7 sm:p-10 border border-[#D9CFC3] bg-[#EFE9DF]">
             <div className="max-w-3xl space-y-3">
               <p className="text-xs tracking-[0.2em] text-[#5E6B55]">TRUST & TRANSPARENCY · SAMPLE</p>
-              <h3 className="text-lg sm:text-xl font-medium text-[#3B2F2A]">
+              <h3 className="font-serif-ko text-lg sm:text-xl font-normal text-[#3B2F2A]">
                 {ABOUT_COPY.trustNoticeTitle}
               </h3>
               <p className="text-sm sm:text-[15px] text-[#5C4E47] leading-[1.85]">

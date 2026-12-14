@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "MaruBuriFallback";
+  src: local("AppleMyungjo"), local("Batang"), local("Georgia");
+  size-adjust: 97%;
+  ascent-override: 92%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}
+
 @theme {
   --color-ivory: #F6F2EC;
   --color-sand: #E8DFD3;
@@ -9,7 +18,8 @@
   --color-sage-deep: #5E6B55;
   --color-hairline: #D9CFC3;
 
-  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-serif: "Cormorant Garamond", "MaruBuri", "MaruBuriFallback", Georgia, serif;
+  --font-serif-ko: "Cormorant Garamond", "MaruBuri", "MaruBuriFallback", Georgia, serif;
   --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
 }
 
@@ -30,7 +40,14 @@
     overflow-x: clip;
   }
 
-  h1, h2, h3, h4 {
+  h1, h2, h3 {
+    font-family: var(--font-serif-ko);
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+    text-wrap: balance;
+  }
+
+  h4 {
     text-wrap: balance;
   }
 
@@ -48,6 +65,11 @@
 
 .font-display {
   font-family: var(--font-serif);
+}
+
+:where(.font-serif-ko) {
+  letter-spacing: -0.01em;
+  word-break: keep-all;
 }
 
 .tabular-nums {

@@ -12,7 +12,7 @@ export function ProgramDetailPage() {
     return (
       <div className="pt-32 pb-28 max-w-[900px] mx-auto px-5 sm:px-8 text-center space-y-6">
         <p className="text-xs tracking-[0.24em] text-[#5E6B55]">PROGRAM NOT FOUND</p>
-        <h1 className="font-display text-4xl font-light text-[#3B2F2A]">
+        <h1 className="font-serif-ko text-[clamp(1.75rem,4vw,2.5rem)] font-light text-[#3B2F2A]">
           요청하신 프로그램을 찾을 수 없습니다
         </h1>
         <Link
@@ -58,11 +58,11 @@ export function ProgramDetailPage() {
                   <span aria-hidden="true">·</span>
                   <span>{program.categoryLabel}</span>
                 </div>
-                <h1 className="font-display text-[clamp(2.1rem,4.2vw,3.4rem)] font-light leading-[1.1] text-[#3B2F2A]">
+                <h1 className="font-serif-ko text-[clamp(2rem,4.2vw,3.4rem)] font-light leading-[1.1] tracking-[0.02em] text-[#3B2F2A]">
                   {program.titleEn}
                 </h1>
-                <p className="text-lg font-medium text-[#5E6B55]">{program.titleKo}</p>
-                <p className="pt-2 text-sm sm:text-[15px] text-[#5C4E47] leading-[1.85]">
+                <p className="font-serif-ko text-lg font-normal text-[#5E6B55]">{program.titleKo}</p>
+                <p className="pt-2 font-serif-ko text-sm sm:text-[15.5px] font-light text-[#5C4E47] leading-[1.9]">
                   {program.overview}
                 </p>
               </div>
@@ -106,7 +106,7 @@ export function ProgramDetailPage() {
           <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-4 space-y-2">
               <p className="text-xs tracking-[0.22em] text-[#5E6B55]">RECOMMENDED FOR</p>
-              <h2 className="text-xl sm:text-2xl font-light text-[#3B2F2A]">이런 분께 추천합니다</h2>
+              <h2 className="font-serif-ko text-xl sm:text-2xl font-light text-[#3B2F2A]">이런 분께 추천합니다</h2>
             </div>
             <ul className="lg:col-span-8 border-t border-[#D9CFC3] divide-y divide-[#D9CFC3]">
               {program.recommendedFor.map((text, idx) => (
@@ -127,7 +127,7 @@ export function ProgramDetailPage() {
           <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-4 space-y-2">
               <p className="text-xs tracking-[0.22em] text-[#5E6B55]">CARE SEQUENCE</p>
-              <h2 className="text-xl sm:text-2xl font-light text-[#3B2F2A]">관리 순서</h2>
+              <h2 className="font-serif-ko text-xl sm:text-2xl font-light text-[#3B2F2A]">관리 순서</h2>
               <p className="text-xs text-[#6E5F58] leading-relaxed pt-1">{program.productNote}</p>
             </div>
             <ol className="lg:col-span-8 space-y-0 border-t border-[#D9CFC3]">
@@ -140,7 +140,7 @@ export function ProgramDetailPage() {
                     STEP {step.step}
                   </span>
                   <div className="sm:col-span-10 space-y-1.5">
-                    <h3 className="text-base font-medium text-[#3B2F2A]">{step.title}</h3>
+                    <h3 className="font-serif-ko text-base font-normal text-[#3B2F2A]">{step.title}</h3>
                     <p className="text-sm text-[#5C4E47] leading-relaxed">{step.detail}</p>
                   </div>
                 </li>
@@ -156,7 +156,7 @@ export function ProgramDetailPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <Reveal className="p-7 sm:p-8 border border-[#D9CFC3] bg-[#F6F2EC] space-y-4">
               <p className="text-xs tracking-[0.2em] text-[#5E6B55]">BEFORE VISIT</p>
-              <h2 className="text-lg font-medium text-[#3B2F2A]">관리 전 확인사항</h2>
+              <h2 className="font-serif-ko text-lg font-normal text-[#3B2F2A]">관리 전 확인사항</h2>
               <ul className="space-y-3 text-sm text-[#5C4E47] leading-relaxed">
                 {program.preCare.map((item) => (
                   <li key={item} className="flex gap-3">
@@ -169,7 +169,7 @@ export function ProgramDetailPage() {
 
             <Reveal delay={0.1} className="p-7 sm:p-8 border border-[#D9CFC3] bg-[#F6F2EC] space-y-4">
               <p className="text-xs tracking-[0.2em] text-[#5E6B55]">AFTER CARE</p>
-              <h2 className="text-lg font-medium text-[#3B2F2A]">관리 후 안내</h2>
+              <h2 className="font-serif-ko text-lg font-normal text-[#3B2F2A]">관리 후 안내</h2>
               <ul className="space-y-3 text-sm text-[#5C4E47] leading-relaxed">
                 {program.postCare.map((item) => (
                   <li key={item} className="flex gap-3">
@@ -199,7 +199,7 @@ export function ProgramDetailPage() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <p className="text-xs tracking-[0.22em] text-[#5E6B55] mb-2">OTHER PROGRAMS</p>
-              <h2 className="text-2xl font-light text-[#3B2F2A]">다른 프로그램 살펴보기</h2>
+              <h2 className="font-serif-ko text-2xl font-light text-[#3B2F2A]">다른 프로그램 살펴보기</h2>
             </div>
             <Link
               to={`/visit?program=${program.slug}#reserve`}
@@ -230,10 +230,10 @@ export function ProgramDetailPage() {
                     <span aria-hidden="true">·</span>
                     <span>{other.duration}</span>
                   </div>
-                  <h3 className="font-display text-2xl text-[#3B2F2A] group-hover:text-[#5E6B55] transition-colors">
+                  <h3 className="font-serif-ko text-2xl font-normal tracking-[0.02em] text-[#3B2F2A] group-hover:text-[#5E6B55] transition-colors">
                     {other.titleEn}
                   </h3>
-                  <p className="text-sm text-[#5C4E47]">{other.titleKo}</p>
+                  <p className="font-serif-ko text-sm font-normal text-[#5C4E47]">{other.titleKo}</p>
                 </div>
               </Link>
             ))}

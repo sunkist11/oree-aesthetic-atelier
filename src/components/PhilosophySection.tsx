@@ -19,7 +19,7 @@ function ScrollRevealLine({ text, index, total, progress, reduced }: ScrollLineP
 
   if (reduced) {
     return (
-      <p className="text-lg sm:text-2xl md:text-[1.75rem] font-light leading-[1.75] text-[#3B2F2A]">
+      <p className="font-serif-ko text-lg sm:text-2xl md:text-[1.75rem] font-light leading-[1.85] text-[#3B2F2A]">
         {text}
       </p>
     );
@@ -28,7 +28,7 @@ function ScrollRevealLine({ text, index, total, progress, reduced }: ScrollLineP
   return (
     <motion.p
       style={{ opacity }}
-      className="text-lg sm:text-2xl md:text-[1.75rem] font-light leading-[1.75] text-[#3B2F2A] will-change-[opacity]"
+      className="font-serif-ko text-lg sm:text-2xl md:text-[1.75rem] font-light leading-[1.85] text-[#3B2F2A] will-change-[opacity]"
     >
       {text}
     </motion.p>
