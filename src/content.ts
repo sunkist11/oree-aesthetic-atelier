@@ -132,13 +132,62 @@ export const BRAND = {
   },
 } as const;
 
-export const NAVIGATION = [
-  { label: 'ABOUT', to: '/about' },
-  { label: 'PROGRAM', to: '/programs' },
-  { label: 'PRICE', to: '/price' },
-  { label: 'JOURNAL', to: '/journal' },
-  { label: 'VISIT', to: '/visit' },
-] as const;
+export interface NavigationItem {
+  label: string;
+  to: string;
+}
+
+export const NAVIGATION: Record<Language, readonly NavigationItem[]> = {
+  KR: [
+    { label: '소개', to: '/about' },
+    { label: '프로그램', to: '/programs' },
+    { label: '요금', to: '/price' },
+    { label: '저널', to: '/journal' },
+    { label: '오시는 길', to: '/visit' },
+  ],
+  EN: [
+    { label: 'ABOUT', to: '/about' },
+    { label: 'PROGRAM', to: '/programs' },
+    { label: 'PRICE', to: '/price' },
+    { label: 'JOURNAL', to: '/journal' },
+    { label: 'VISIT', to: '/visit' },
+  ],
+} as const;
+
+export const NAV_ARIA: Record<
+  Language,
+  {
+    homeLink: string;
+    primaryNav: string;
+    mobileDialog: string;
+    mobileNav: string;
+    footerNav: string;
+    openMenu: string;
+    closeMenu: string;
+    languageGroup: string;
+  }
+> = {
+  KR: {
+    homeLink: 'ORÉE AESTHETIC ATELIER 홈으로 이동',
+    primaryNav: '주 메뉴',
+    mobileDialog: '모바일 전체 메뉴',
+    mobileNav: '모바일 내비게이션',
+    footerNav: '푸터 메뉴',
+    openMenu: '전체 메뉴 열기',
+    closeMenu: '메뉴 닫기',
+    languageGroup: '언어 선택',
+  },
+  EN: {
+    homeLink: 'Go to ORÉE AESTHETIC ATELIER home',
+    primaryNav: 'Main navigation',
+    mobileDialog: 'Mobile menu',
+    mobileNav: 'Mobile navigation',
+    footerNav: 'Footer navigation',
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu',
+    languageGroup: 'Language selector',
+  },
+};
 
 export const HOME_COPY: Record<
   Language,

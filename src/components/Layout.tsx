@@ -2,7 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { Menu, Phone, Calendar, X } from 'lucide-react';
-import { BRAND, HOME_COPY, NAVIGATION } from '../content';
+import { BRAND, HOME_COPY, NAV_ARIA, NAVIGATION } from '../content';
 import { useLanguage } from '../context/LanguageContext';
 import { OreeLogo } from './OreeLogo';
 
@@ -80,6 +80,9 @@ export function Layout({ children }: LayoutProps) {
   };
 
   const reserveLabel = HOME_COPY[lang].reserveButton;
+  const navItems = NAVIGATION[lang];
+  const navAria = NAV_ARIA[lang];
+  const isKr = lang === 'KR';
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F6F2EC] text-[#3B2F2A]">
@@ -103,20 +106,22 @@ export function Layout({ children }: LayoutProps) {
           {/* Brand */}
           <Link
             to="/"
-            aria-label="ORÉE AESTHETIC ATELIER 홈으로 이동"
+            aria-label={navAria.homeLink}
             className="inline-flex items-center min-h-[44px]"
           >
             <OreeLogo inverted={isTransparentHeader} />
           </Link>
 
           {/* Desktop Navigation */}
-          <nav aria-label="주 메뉴" className="hidden lg:flex items-center gap-8">
-            {NAVIGATION.map((item) => (
+          <nav aria-label={navAria.primaryNav} className="hidden lg:flex items-center gap-8">
+            {navItems.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 className={({ isActive }) =>
-                  `relative py-2 text-xs tracking-[0.2em] whitespace-nowrap shrink-0 transition-colors duration-200 ${
+                  `relative py-2 whitespace-nowrap shrink-0 transition-colors duration-200 ${
+                    isKr ? 'text-[13px] tracking-[0.05em]' : 'text-xs tracking-[0.2em]'
+                  } ${
                     isTransparentHeader
                       ? isActive
                         ? 'text-[#F6F2EC] font-medium'
@@ -145,7 +150,7 @@ export function Layout({ children }: LayoutProps) {
           <div className="hidden lg:flex items-center gap-5 shrink-0">
             <div
               role="group"
-              aria-label="언어 선택"
+              aria-label={navAria.languageGroup}
               className={`flex items-center gap-1.5 text-xs tracking-[0.14em] ${
                 isTransparentHeader ? 'text-[#F6F2EC]/75' : 'text-[#6E5F58]'
               }`}
@@ -209,7 +214,7 @@ export function Layout({ children }: LayoutProps) {
             <button
               type="button"
               onClick={() => setMobileMenuOpen((v) => !v)}
-              aria-label={mobileMenuOpen ? '메뉴 닫기' : '전체 메뉴 열기'}
+              aria-label={mobileMenuOpen ? navAria.closeMenu : navAria.openMenu}
               aria-expanded={mobileMenuOpen}
               className={`min-w-[44px] min-h-[44px] flex items-center justify-center cursor-pointer ${
                 isTransparentHeader ? 'text-[#F6F2EC]' : 'text-[#3B2F2A]'
@@ -232,24 +237,24 @@ export function Layout({ children }: LayoutProps) {
             className="fixed inset-0 z-50 bg-[#F6F2EC] text-[#3B2F2A] flex flex-col justify-between px-6 py-5 overflow-y-auto"
             role="dialog"
             aria-modal="true"
-            aria-label="모바일 전체 메뉴"
+            aria-label={navAria.mobileDialog}
           >
             <div className="flex items-center justify-between h-11">
-              <Link to="/" onClick={() => setMobileMenuOpen(false)} aria-label="ORÉE 홈">
+              <Link to="/" onClick={() => setMobileMenuOpen(false)} aria-label={navAria.homeLink}>
                 <OreeLogo />
               </Link>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
-                aria-label="메뉴 닫기"
+                aria-label={navAria.closeMenu}
                 className="min-w-[44px] min-h-[44px] flex items-center justify-center text-[#3B2F2A] cursor-pointer"
               >
                 <X size={24} strokeWidth={1.4} />
               </button>
             </div>
 
-            <nav aria-label="모바일 내비게이션" className="my-auto py-8 flex flex-col gap-5">
-              {NAVIGATION.map((item, idx) => (
+            <nav aria-label={navAria.mobileNav} className="my-auto py-8 flex flex-col gap-5">
+              {navItems.map((item, idx) => (
                 <motion.div
                   key={item.to}
                   initial={prefersReduced ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
@@ -264,7 +269,11 @@ export function Layout({ children }: LayoutProps) {
                     to={item.to}
                     onClick={() => setMobileMenuOpen(false)}
                     className={({ isActive }) =>
-                      `block py-1 font-display text-[clamp(2rem,9vw,3.2rem)] font-light tracking-[0.12em] leading-tight transition-colors ${
+                      `block py-1 font-serif-ko font-light leading-tight transition-colors ${
+                        isKr
+                          ? 'text-[clamp(1.85rem,8vw,2.9rem)] tracking-[0.02em]'
+                          : 'text-[clamp(2rem,9vw,3.2rem)] tracking-[0.12em]'
+                      } ${
                         isActive ? 'text-[#5E6B55]' : 'text-[#3B2F2A] hover:text-[#5E6B55]'
                       }`
                     }
@@ -380,8 +389,13 @@ export function Layout({ children }: LayoutProps) {
             </div>
 
             <div className="lg:col-span-3 flex flex-col justify-between gap-6">
-              <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs tracking-[0.14em] text-[#5C4E47]">
-                {NAVIGATION.map((item) => (
+              <nav
+                aria-label={navAria.footerNav}
+                className={`flex flex-wrap gap-x-5 gap-y-2 text-[#5C4E47] ${
+                  isKr ? 'text-[13px] tracking-[0.05em]' : 'text-xs tracking-[0.14em]'
+                }`}
+              >
+                {navItems.map((item) => (
                   <Link
                     key={item.to}
                     to={item.to}
@@ -392,11 +406,11 @@ export function Layout({ children }: LayoutProps) {
                 ))}
                 <Link
                   to="/privacy"
-                  className="hover:text-[#3B2F2A] py-1 whitespace-nowrap font-medium text-[#3B2F2A] transition-colors"
+                  className="hover:text-[#3B2F2A] py-1 whitespace-nowrap font-medium text-[#3B2F2A] tracking-[0.05em] transition-colors"
                 >
                   개인정보처리방침
                 </Link>
-              </div>
+              </nav>
 
               <div className="flex items-center gap-3">
                 <button
